@@ -10,7 +10,6 @@ export default defineConfig({
       fileName: (format) => `panda-auth-ui.${format}.js`,
     },
     rollupOptions: {
-      // don’t bundle React into your lib
       external: ["react", "react-dom"],
       output: {
         globals: {

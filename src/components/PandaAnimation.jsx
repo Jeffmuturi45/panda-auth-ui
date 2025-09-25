@@ -65,12 +65,11 @@ const PandaAnimation = ({ animationState }) => {
         {animationState === 'idle' && (
           <div className="wave-animation position-absolute bottom-0 start-50 translate-middle-x">
             {[0, 1, 2].map(i => (
-              <span 
-                key={i}
-                style={{ '--i': i }}
-                className="mx-1 rounded-circle bg-dark"
-                style={{ width: '4px', height: '4px' }}
-              ></span>
+              <span
+  className="mx-1 rounded-circle bg-dark"
+  style={{ '--i': i, width: '4px', height: '4px' }}
+></span>
+
             ))}
           </div>
         )}
