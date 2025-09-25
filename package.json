@@ -1,6 +1,6 @@
 {
   "name": "panda-auth-ui",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "A modern animated login and register form UI library with panda animations built with React and Bootstrap",
   "type": "module",
   "main": "dist/panda-auth-ui.umd.js",
