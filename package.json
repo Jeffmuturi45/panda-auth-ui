@@ -1,0 +1,66 @@
+{
+  "name": "panda-auth-ui",
+  "version": "1.0.2",
+  "description": "A modern animated login and register form UI library with panda animations built with React and Bootstrap",
+  "type": "module",
+  "main": "index.js",
+  "module": "index.js",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "tailwind:init": "tailwindcss init -p",
+    "dev": "vite",
+    "build": "vite build",
+    "prepublishOnly": "npm run build",
+    "lint": "eslint src --ext js,jsx --report-unused-disable-directives --max-warnings 0",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "keywords": [
+    "react",
+    "login",
+    "register",
+    "authentication",
+    "ui",
+    "bootstrap",
+    "animation",
+    "panda",
+    "forms",
+    "react-components"
+  ],
+  "author": "Jeff Muturi",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jeffmuturi45/panda-auth-ui.git"
+  },
+  "homepage": "https://github.com/Jeffmuturi45/panda-auth-ui#readme",
+  "bugs": {
+    "url": "https://github.com/Jeffmuturi45/panda-auth-ui/issues"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.36.0",
+    "@types/react": "^19.1.13",
+    "@types/react-dom": "^19.1.9",
+    "@vitejs/plugin-react": "^5.0.3",
+    "autoprefixer": "^10.4.21",
+    "eslint": "^9.36.0",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.20",
+    "globals": "^16.4.0",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.13",
+    "vite": "^7.1.7"
+  }
+}
