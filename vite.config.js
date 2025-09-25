@@ -1,4 +1,3 @@
-// vite.config.js
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 
@@ -6,12 +5,12 @@ export default defineConfig({
   plugins: [react()],
   build: {
     lib: {
-      entry: "./src/index.js",       // <- main entry
-      name: "PandaAuthUI",           // global var name for UMD
+      entry: "./src/index.js",
+      name: "PandaAuthUI",
       fileName: (format) => `panda-auth-ui.${format}.js`,
     },
     rollupOptions: {
-      external: ["react", "react-dom"],  // don't bundle React
+      external: ["react", "react-dom"], // exclude react from bundle
       output: {
         globals: {
           react: "React",
