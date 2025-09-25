@@ -10,7 +10,12 @@ export default defineConfig({
       fileName: (format) => `panda-auth-ui.${format}.js`,
     },
     rollupOptions: {
-      external: ["react", "react-dom"], // exclude react from bundle
+      external: [
+        "react",
+        "react-dom",
+        "bootstrap/dist/css/bootstrap.min.css",
+        "@fortawesome/fontawesome-free/css/all.min.css",
+      ],
       output: {
         globals: {
           react: "React",
